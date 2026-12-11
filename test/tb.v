@@ -28,7 +28,7 @@ module tb ();
 `endif
 
   // Replace tt_um_example with your module name:
-  tt_um_Ortana45_CheckersTest(
+  tt_um_Ortana45_CheckersTest tb_dut (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
